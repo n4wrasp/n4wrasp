@@ -22,6 +22,14 @@
 </p>
 
 <p align="center">
+  🌐 <a href="https://n4wrasp.github.io/?lang=en">English</a> ·
+  <a href="https://n4wrasp.github.io/?lang=es">Español</a> ·
+  <a href="https://n4wrasp.github.io/?lang=ru">Русский</a> ·
+  <a href="https://n4wrasp.github.io/?lang=ar">العربية</a> ·
+  <a href="https://n4wrasp.github.io/?lang=zh">中文</a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Honeypots-Cowrie_+_AI_decoy-1d1e22?style=flat-square&logo=hackthebox&logoColor=9fe3c8">
   <img src="https://img.shields.io/badge/Detection-Sigma_rules-1d1e22?style=flat-square&logo=elastic&logoColor=9fe3c8">
   <img src="https://img.shields.io/badge/MITRE-ATT%26CK_+_ATLAS-1d1e22?style=flat-square&logoColor=9fe3c8">
