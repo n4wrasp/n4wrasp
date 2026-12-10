@@ -1,7 +1,7 @@
 <h2>Horus</h2>
 <p>Reconstrucción de incidentes de seguridad.</p>
 <p align="center">
-  <img src="./horus-demo.gif" alt="Horus mostrando la cronología de un incidente" width="800">
+  <img src="https://raw.githubusercontent.com/n4wrasp/n4wrasp/main/horus-demo.gif" alt="Horus demo" width="800">
 </p>
 
 <h2>Zorya</h2>
