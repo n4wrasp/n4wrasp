@@ -1,7 +1,7 @@
 <h2>Horus</h2>
 <p>Reconstrucción de incidentes de seguridad.</p>
 <p align="center">
-  <img src="./horusgif" alt="Horus demo" width="800">
+  <img src="./horus.gif" alt="Horus demo" width="800">
 </p>
 
 <h2>Zorya</h2>
